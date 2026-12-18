@@ -2,16 +2,16 @@
    APCNB / NBPAC — Dictionnaire de traduction bilingue
    French (fr) is the default. English (en) mirrors every key.
    The association name itself changes with the language:
-     FR : Association professionnelle de criminologie du Nouveau-Brunswick
-     EN : New Brunswick Professional Association of Criminology
+     FR : Association professionnelle des criminologues du Nouveau-Brunswick
+     EN : New Brunswick Professional Association of Criminologists
    ============================================================ */
 window.APCNB_TRANSLATIONS = {
   fr: {
-    "meta.description": "Association professionnelle de criminologie du Nouveau-Brunswick — promotion de l'excellence, de l'éthique et de la reconnaissance professionnelle en criminologie.",
+    "meta.description": "Association professionnelle des criminologues du Nouveau-Brunswick — promotion de l'excellence, de l'éthique et de la reconnaissance professionnelle en criminologie.",
     "a11y.skip": "Aller au contenu principal",
 
     "brand.acronym": "APCNB",
-    "brand.full": "Association professionnelle de criminologie du Nouveau-Brunswick",
+    "brand.full": "Association professionnelle des criminologues du Nouveau-Brunswick",
 
     "nav.menu": "Menu",
     "nav.mission": "Mission",
@@ -66,7 +66,7 @@ window.APCNB_TRANSLATIONS = {
 
     "about.eyebrow": "À propos",
     "about.title": "Qui nous sommes",
-    "about.p1": "L'Association professionnelle de criminologie du Nouveau-Brunswick (APCNB) est une association professionnelle sans but lucratif qui rassemble les personnes diplômées et praticiennes en criminologie de la province.",
+    "about.p1": "L'Association professionnelle des criminologues du Nouveau-Brunswick (APCNB) est une association professionnelle sans but lucratif qui rassemble les personnes diplômées et praticiennes en criminologie de la province.",
     "about.p2": "Nous appuyons nos membres tout au long de leur carrière : encadrement de l'admission, formation continue, code de déontologie, défense de la profession et représentation auprès des instances publiques.",
     "about.p3": "Conformément au caractère bilingue du Nouveau-Brunswick, tous nos services, communications et documents sont offerts en français et en anglais.",
     "about.do.title": "Ce que nous faisons",
@@ -218,11 +218,11 @@ window.APCNB_TRANSLATIONS = {
   },
 
   en: {
-    "meta.description": "New Brunswick Professional Association of Criminology — advancing excellence, ethics and professional recognition in criminology.",
+    "meta.description": "New Brunswick Professional Association of Criminologists — advancing excellence, ethics and professional recognition in criminology.",
     "a11y.skip": "Skip to main content",
 
     "brand.acronym": "NBPAC",
-    "brand.full": "New Brunswick Professional Association of Criminology",
+    "brand.full": "New Brunswick Professional Association of Criminologists",
 
     "nav.menu": "Menu",
     "nav.mission": "Mission",
@@ -277,7 +277,7 @@ window.APCNB_TRANSLATIONS = {
 
     "about.eyebrow": "About",
     "about.title": "Who we are",
-    "about.p1": "The New Brunswick Professional Association of Criminology (NBPAC) is a not-for-profit professional association bringing together the province's criminology graduates and practitioners.",
+    "about.p1": "The New Brunswick Professional Association of Criminologists (NBPAC) is a not-for-profit professional association bringing together the province's criminology graduates and practitioners.",
     "about.p2": "We support our members throughout their careers: overseeing admission, continuing education, a code of ethics, advocacy for the profession, and representation before public bodies.",
     "about.p3": "In keeping with New Brunswick's bilingual character, all of our services, communications and documents are offered in both French and English.",
     "about.do.title": "What we do",

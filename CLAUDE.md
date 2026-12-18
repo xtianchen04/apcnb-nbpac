@@ -1,6 +1,6 @@
 # CLAUDE.md — Guide de reprise du projet APCNB / NBPAC
 
-Site web bilingue (FR/EN) de l'Association professionnelle de criminologie du
+Site web bilingue (FR/EN) de l'Association professionnelle des criminologues du
 Nouveau-Brunswick. Le propriétaire n'est pas développeur : expliquer en langage
 simple, en français, et confirmer avant toute action difficile à annuler.
 
