@@ -1,12 +1,12 @@
 # APCNB / NBPAC — Site web bilingue
 
-**Association professionnelle de criminologie du Nouveau-Brunswick**
-**New Brunswick Professional Association of Criminology**
+**Association professionnelle des criminologues du Nouveau-Brunswick**
+**New Brunswick Professional Association of Criminologists**
 
 Site web statique entièrement bilingue (français / anglais) avec bascule de langue.
 Le nom de l'association change selon la langue choisie :
-- **FR** → Association professionnelle de criminologie du Nouveau-Brunswick (APCNB)
-- **EN** → New Brunswick Professional Association of Criminology (NBPAC)
+- **FR** → Association professionnelle des criminologues du Nouveau-Brunswick (APCNB)
+- **EN** → New Brunswick Professional Association of Criminologists (NBPAC)
 
 ## Structure
 

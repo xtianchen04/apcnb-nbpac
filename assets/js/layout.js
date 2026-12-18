@@ -63,7 +63,7 @@
             '<span class="brand-mark" aria-hidden="true"><img src="assets/img/logo.png" width="46" height="46" alt="" /></span>' +
             '<span class="brand-text">' +
               '<strong class="brand-acronym" data-i18n="brand.acronym">APCNB</strong>' +
-              '<span class="brand-full" data-i18n="brand.full">Association professionnelle de criminologie du Nouveau-Brunswick</span>' +
+              '<span class="brand-full" data-i18n="brand.full">Association professionnelle des criminologues du Nouveau-Brunswick</span>' +
             "</span>" +
           "</a>" +
           '<nav class="main-nav" aria-label="Navigation principale">' +
@@ -105,7 +105,7 @@
             '<div class="footer-brand">' +
               '<img src="assets/img/logo.png" width="48" height="48" alt="" />' +
               "<div><strong>APCNB · NBPAC</strong>" +
-              '<span data-i18n="brand.full">Association professionnelle de criminologie du Nouveau-Brunswick</span></div>' +
+              '<span data-i18n="brand.full">Association professionnelle des criminologues du Nouveau-Brunswick</span></div>' +
             "</div>" +
             '<div class="footer-cols">' + cols + "</div>" +
           "</div>" +

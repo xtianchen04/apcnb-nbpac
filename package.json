@@ -1,7 +1,7 @@
 {
   "name": "criminologie-nb",
   "version": "1.0.0",
-  "description": "**Association professionnelle de criminologie du Nouveau-Brunswick** **New Brunswick Professional Association of Criminology**",
+  "description": "**Association professionnelle des criminologues du Nouveau-Brunswick** **New Brunswick Professional Association of Criminologists**",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
