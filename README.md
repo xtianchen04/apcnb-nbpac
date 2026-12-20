@@ -135,3 +135,5 @@ Ouvrir `index.html` dans un navigateur. Aucune dépendance ni serveur requis (le
 7. Formulaire d'adhésion (imprimable / PDF)
 
 © 2026 APCNB / NBPAC
+
+> Reprise du projet (où c'est publié, services, état, comment relancer) : voir [REPRISE.md](REPRISE.md).
